@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-montserrat: Montserrat;
+    --color-fiap: #dc143d;
+    --color-trinidad-50: #fff7ec;
+    --color-trinidad-100: #ffeed3;
+    --color-trinidad-200: #ffd9a5;
+    --color-trinidad-300: #ffbd6d;
+    --color-trinidad-400: #ff9632;
+    --color-trinidad-500: #ff780a;
+    --color-trinidad-600: #e75800;
+    --color-trinidad-700: #cc4502;
+    --color-trinidad-800: #a1360b;
+    --color-trinidad-900: #822f0c;
+    --color-trinidad-950: #461504;
+}

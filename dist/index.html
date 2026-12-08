@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finux.</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="font-inter bg-[##F6F8FC] dark:bg-black">
+
+    <!-- Botão hamburguer para telas pequenas e médias -->
+    <button id="btn-menu"
+        class="lg:hidden fixed top-6 left-4 z-50 p-2 rounded-lg bg-[#14213D] text-white text-2xl cursor-pointer">☰</button>
+    <!-- Dimming da tela para tela pequenas e médias -->
+    <div id="overlay" class="hidden fixed inset-0 z-30 bg-black/50 lg:hidden"></div>
+    <!-- Logo para telas pequenas e médias -->
+    <div id="logo-topo" class="lg:hidden pt-6 pb-2 pl-4 bg-[#14213D]">
+        <h1 class="text-white dark:text-white font-bold text-4xl pl-12">finux.</h1>
+        <h4 class="text-[#B5C2DF] text-sm pl-12">controle financeiro</h4>
+    </div>
+    <div class="flex">
+        <!-- Side Bar -->
+        <div id="side-bar"
+            class="flex flex-col fixed inset-y-0 left-0 z-40 md:w-62 w-[80%] h-dvh bg-[#14213D] px-6 py-3 -translate-x-full transition-transform duration-300 lg:static lg:translate-x-0 lg:w-62 lg:shrink-0">
+
+            <!-- Logo telas grandes -->
+            <div id="logo" class="pt-6">
+                <h1 class="text-white font-bold text-3xl pl-12 lg:pl-0">finux.</h1>
+                <h4 class="text-[#B5C2DF] text-xs pl-12 lg:pl-0">controle financeiro</h4>
+            </div>
+            <!-- Botoes areas da aplicação -->
+            <nav class="flex flex-1 flex-col gap-2 px-2 py-12 overflow-y-auto text-[13px] ">
+                <button id="bnt-1" name="visao-geral"
+                    class="px-6 py-3 text-[#C8D2E8] font-medium text-left hover:text-white hover:scale-102 rounded-xl duration-300 cursor-pointer">Visão
+                    geral</button>
+                <button id="btn-2" name="nova-despesa" class="px-6 py-3
+         text-white font-medium text-left bg-[#2764E7] rounded-xl hover:scale-105 duration-300 cursor-pointer">Nova
+                    despesa</button>
+                <button id="btn-3" name="historico"
+                    class="px-6 py-3 text-[#C8D2E8] font-medium text-left hover:text-white hover:scale-102 duration-300 cursor-pointer">Histórico</button>
+                <button id="btn-4" name="limites"
+                    class="px-6 py-3 text-[#C8D2E8] font-medium text-left hover:text-white hover:scale-102 duration-300 cursor-pointer">Limites</button>
+                <button id="btn-5" name="open-finance"
+                    class="px-6 py-3 text-[#C8D2E8] font-medium text-left hover:text-white hover:scale-102 duration-300 cursor-pointer">Open
+                    Finance</button>
+                <button id="btn-6" name="acessibilidade"
+                    class="px-6 py-3 text-[#C8D2E8] font-medium text-left  hover:text-white hover:scale-102 duration-300 cursor-pointer">Acessibilidade</button>
+            </nav>
+
+            <!-- Perfil usuario -->
+            <button id="perfil" class="flex items-center pb-6 pt-8 border-t border-t-[#40516F] cursor-pointer">
+                <img id="foto-cliente" src="./images/index/imagem-cliente.svg" alt="Foto do cliente" class="w-10">
+                <div class="flex flex-col px-4">
+                    <h2 id="nome-cliente" class="text-white font-medium text-[13px]">Marina Santos</h2>
+                    <h4 id="conta-cliente" class="text-[#B5C2DF] text-[11px]">Conta pessoal</h4>
+                </div>
+            </button>
+        </div>
+
+        <!-- <button class="px-6 py-3 bg-indigo-600 text-white rounded-lg
+                        hover:bg-indigo-700 transition cursor-pointer" id="btn-theme">
+        Alternar modo de iluminação
+    </button> -->
+
+        <main class="flex-1 min-w-0 p-6">
+            <h2 id="titulo-pagina" class="text-xl lg:text-3xl font-bold text-[#14213D] text-wrap">Registrar uma despesa</h2>
+            <h4 id="descricao-pagina" class="text-xs lg:text-sm font-light text-[#63708A] text-wrap">Preencha os dados e salve para atualizar seu controle</h4>
+        </main>
+    </div>
+
+    <script src="./js/dark.js"></script>
+    <script src="./js/app.js"></script>
+
+</body>
+
+</html>
