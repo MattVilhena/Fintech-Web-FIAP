@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="./css/styles.css">
 </head>
 
-<body class="font-inter bg-[##F6F8FC] dark:bg-black">
+<body class="font-inter bg-[#F6F8FC] dark:bg-black">
 
     <!-- Botão hamburguer para telas pequenas e médias -->
     <button id="btn-menu"
@@ -66,8 +66,66 @@
     </button> -->
 
         <main class="flex-1 min-w-0 p-6">
-            <h2 id="titulo-pagina" class="text-xl lg:text-3xl font-bold text-[#14213D] text-wrap">Registrar uma despesa</h2>
-            <h4 id="descricao-pagina" class="text-xs lg:text-sm font-light text-[#63708A] text-wrap">Preencha os dados e salve para atualizar seu controle</h4>
+            <h2 id="titulo-pagina" class="text-xl lg:text-3xl font-bold text-[#14213D] text-wrap pb-1">Registrar uma
+                despesa</h2>
+            <h4 id="descricao-pagina" class="text-xs lg:text-sm font-light text-[#63708A] text-wrap pb-5">Preencha os
+                dados e salve para atualizar seu controle</h4>
+
+            <div id="dados-despesa" class="flex flex-col lg:flex-row gap-5 p-3">
+                <div id="form-despesa"
+                    class="bg-white lg:w-[50%] w-full  border border-[#E4E9F2] rounded-2xl p-6">
+                    <h3 class="pb-5 text-[#14213D] font-semibold text-[18px]">Dados da transação</h3>
+
+                    <form id="form" class="grid max-w-xl gap-7 p-6 grid-cols-2">
+                        <div class="flex flex-col col-span-2 gap-1">
+                            <label for="valor" class="text-[13px] font-semibold">Valor</label>
+                            <input type="number" id="valor" name="valor" required placeholder="Ex: R$ 89,90" class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                        </div>
+                        <div class="flex flex-col col-span-2 gap-1">
+                            <label for="descricao" class="text-[13px] font-semibold">Descrição</label>
+                            <input type="text" id="descricao" name="descricao" required placeholder="Ex: Farmácia Araújo" class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                        </div>
+                        <div class="flex flex-col lg:col-span-1 col-span-2 gap-1">
+                            <label for="categoria" class="text-[13px] font-semibold">Categoria</label>
+                            <select name="categoria" id="categoria" class="appearance-none bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]" required>
+                                <option value="" disabled selected hidden>Selecione...</option>
+                                <option value="alimentacao">Alimentação</option>
+                                <option value="transporte">Transporte</option>
+                                <option value="moradia">Moradia</option>
+                                <option value="lazer">Lazer</option>
+                                <option value="outras">Outras</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col lg:col-span-1 col-span-2 gap-1">
+                            <label for="data" class="text-[13px] font-semibold">Data</label>
+                            <input type="date" id="data" name="data" required class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                        </div>
+                        <div class="flex flex-col col-span-2 gap-1">
+                            <label for="observacoes" class="text-[13px] font-semibold">Observações</label>
+                            <input type="text" id="observacoes" name="observacoes" placeholder="Ex: Compra de remédio para dor de cabeça" class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                        </div>
+                        <div class="flex flex-col col-span-2 gap-1">
+                            <label for="pagamento" class="text-[13px] font-semibold">Selecione a forma de pagamento</label>
+                            <select name="pagamento" id="pagamento" class="appearance-none bg-[#F6F8FC] rounded-xl px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]" required>
+                                <option value="" disabled selected hidden>Selecione...</option>
+                                <option value="alimentacao">Cartão Nubank •••• 4821</option>
+                                <option value="transporte">Cartão Bradesco •••• 7632</option>
+                                <option value="moradia">Dinheiro</option>
+                                <option value="lazer">Pix</option>
+                                <option value="outras">Outras</option>
+                            </select>
+                        </div>
+                        <button type="submit" class=" flex flex-col col-span-2 gap-1 justify-self-center w-1/2 py-3 border border-[#ffffff] text-white rounded-2xl bg-[#2764E7] cursor-pointer hover:bg-[#2764e7d5] duration-300">Salvar despesa</button>
+
+                    </form>
+                </div>
+                <div id="previsao-orcamento"
+                    class="bg-white lg:w-[50%] w-full h-[30dvh] border border-[#E4E9F2] rounded-2xl p-6">
+                    <h3>No seu orçamento</h3>
+                </div>
+
+
+            </div>
         </main>
     </div>
 
