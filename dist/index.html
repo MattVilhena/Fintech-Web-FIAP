@@ -10,16 +10,17 @@
 </head>
 
 <body class="font-inter bg-[#F6F8FC] dark:bg-black">
-
-    <!-- Botão hamburguer para telas pequenas e médias -->
-    <button id="btn-menu"
-        class="lg:hidden fixed top-6 left-4 z-50 p-2 rounded-lg bg-[#14213D] text-white text-2xl cursor-pointer">☰</button>
     <!-- Dimming da tela para tela pequenas e médias -->
     <div id="overlay" class="hidden fixed inset-0 z-30 bg-black/50 lg:hidden"></div>
     <!-- Logo para telas pequenas e médias -->
-    <div id="logo-topo" class="lg:hidden pt-6 pb-2 pl-4 bg-[#14213D]">
-        <h1 class="text-white dark:text-white font-bold text-4xl pl-12">finux.</h1>
-        <h4 class="text-[#B5C2DF] text-sm pl-12">controle financeiro</h4>
+    <div id="logo-topo" class="lg:hidden flex items-center gap-4 pt-6 pb-2 pl-4 bg-[#14213D]">
+        <!-- Botão hamburguer para telas pequenas e médias -->
+        <button id="btn-menu"
+            class="lg:hidden top-6 left-4 z-50 p-2 rounded-lg bg-[#14213D] text-white text-2xl cursor-pointer">☰</button>
+        <div>
+            <h1 class="text-white dark:text-white font-bold text-3xl">finux.</h1>
+            <h4 class="text-[#B5C2DF] text-xs">controle financeiro</h4>
+        </div>
     </div>
     <div class="flex">
         <!-- Side Bar -->
@@ -32,7 +33,7 @@
                 <h4 class="text-[#B5C2DF] text-xs pl-12 lg:pl-0">controle financeiro</h4>
             </div>
             <!-- Botoes areas da aplicação -->
-            <nav class="flex flex-1 flex-col gap-2 px-2 py-12 overflow-y-auto text-[13px] ">
+            <nav class="flex flex-1 flex-col gap-2 py-12 overflow-y-auto text-[13px] ">
                 <button id="bnt-1" name="visao-geral"
                     class="px-6 py-3 text-[#C8D2E8] font-medium text-left hover:text-white hover:scale-102 rounded-xl duration-300 cursor-pointer">Visão
                     geral</button>
@@ -66,28 +67,34 @@
     </button> -->
 
         <main class="flex-1 min-w-0 p-6">
-            <h2 id="titulo-pagina" class="text-xl lg:text-3xl font-bold text-[#14213D] text-wrap pb-1">Registrar uma
+            <h2 id="titulo-pagina" class="text-xl lg:text-3xl font-bold text-[#14213D] text-wrap pl-4 pb-1">Registrar
+                uma
                 despesa</h2>
-            <h4 id="descricao-pagina" class="text-xs lg:text-sm font-light text-[#63708A] text-wrap pb-5">Preencha os
+            <h4 id="descricao-pagina" class="text-xs lg:text-sm font-light text-[#63708A] text-wrap pl-4 pb-5">Preencha
+                os
                 dados e salve para atualizar seu controle</h4>
 
             <div id="dados-despesa" class="flex flex-col lg:flex-row gap-5 p-3">
-                <div id="form-despesa"
-                    class="bg-white lg:w-[50%] w-full  border border-[#E4E9F2] rounded-2xl p-6">
+                <div id="form-despesa" class="bg-white lg:w-[50%] w-full border border-[#E4E9F2] rounded-2xl p-6">
                     <h3 class="pb-5 text-[#14213D] font-semibold text-[18px]">Dados da transação</h3>
 
-                    <form id="form" class="grid max-w-xl gap-7 p-6 grid-cols-2">
+                    <form id="form" class="grid max-w-xl mx-auto gap-7 p-6 grid-cols-2">
                         <div class="flex flex-col col-span-2 gap-1">
                             <label for="valor" class="text-[13px] font-semibold">Valor</label>
-                            <input type="number" id="valor" name="valor" required placeholder="Ex: R$ 89,90" class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                            <input type="number" id="valor" name="valor" required placeholder="Ex: R$ 89,90"
+                                class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
                         </div>
                         <div class="flex flex-col col-span-2 gap-1">
                             <label for="descricao" class="text-[13px] font-semibold">Descrição</label>
-                            <input type="text" id="descricao" name="descricao" required placeholder="Ex: Farmácia Araújo" class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                            <input type="text" id="descricao" name="descricao" required
+                                placeholder="Ex: Farmácia Araújo"
+                                class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
                         </div>
                         <div class="flex flex-col lg:col-span-1 col-span-2 gap-1">
                             <label for="categoria" class="text-[13px] font-semibold">Categoria</label>
-                            <select name="categoria" id="categoria" class="appearance-none bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]" required>
+                            <select name="categoria" id="categoria"
+                                class="appearance-none bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]"
+                                required>
                                 <option value="" disabled selected hidden>Selecione...</option>
                                 <option value="alimentacao">Alimentação</option>
                                 <option value="transporte">Transporte</option>
@@ -98,15 +105,21 @@
                         </div>
                         <div class="flex flex-col lg:col-span-1 col-span-2 gap-1">
                             <label for="data" class="text-[13px] font-semibold">Data</label>
-                            <input type="date" id="data" name="data" required class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                            <input type="date" id="data" name="data" required
+                                class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
                         </div>
                         <div class="flex flex-col col-span-2 gap-1">
                             <label for="observacoes" class="text-[13px] font-semibold">Observações</label>
-                            <input type="text" id="observacoes" name="observacoes" placeholder="Ex: Compra de remédio para dor de cabeça" class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
+                            <input type="text" id="observacoes" name="observacoes"
+                                placeholder="Ex: Compra de remédio para dor de cabeça"
+                                class=" bg-[#F6F8FC] rounded-xl border border-[#E4E9F2] px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]">
                         </div>
                         <div class="flex flex-col col-span-2 gap-1">
-                            <label for="pagamento" class="text-[13px] font-semibold">Selecione a forma de pagamento</label>
-                            <select name="pagamento" id="pagamento" class="appearance-none bg-[#F6F8FC] rounded-xl px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]" required>
+                            <label for="pagamento" class="text-[13px] font-semibold">Selecione a forma de
+                                pagamento</label>
+                            <select name="pagamento" id="pagamento"
+                                class="appearance-none bg-[#F6F8FC] rounded-xl px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#2764E7]"
+                                required>
                                 <option value="" disabled selected hidden>Selecione...</option>
                                 <option value="alimentacao">Cartão Nubank •••• 4821</option>
                                 <option value="transporte">Cartão Bradesco •••• 7632</option>
@@ -115,17 +128,39 @@
                                 <option value="outras">Outras</option>
                             </select>
                         </div>
-                        <button type="submit" class=" flex flex-col col-span-2 gap-1 justify-self-center w-1/2 py-3 border border-[#ffffff] text-white rounded-2xl bg-[#2764E7] cursor-pointer hover:bg-[#2764e7d5] duration-300">Salvar despesa</button>
+                        <button type="submit"
+                            class="flex flex-col col-span-2 gap-1 justify-self-center w-1/2 py-3 text-wrap text-white rounded-2xl bg-[#2764E7] cursor-pointer hover:bg-[#2764e7d5] duration-300">Salvar
+                            despesa</button>
 
                     </form>
                 </div>
-                <div id="previsao-orcamento"
-                    class="bg-white lg:w-[50%] w-full h-[30dvh] border border-[#E4E9F2] rounded-2xl p-6">
-                    <h3>No seu orçamento</h3>
-                </div>
 
+                <div class="flex flex-col gap-5 w-full lg:w-[50%]">
 
-            </div>
+                    <div id="previsao-orcamento"
+                        class="bg-white w-full border border-[#E4E9F2] rounded-2xl p-6">
+                        <h3 class="pb-5 text-[#14213D] font-semibold text-[18px]">No seu orçamento:</h3>
+                        <div id="categoria-orcamento" class="text-[13px] font-light py-3">Saúde</div>
+                            <div id="valor-despesa" class="text-4xl font-bold py-3">R$ 86,90</div>
+                            <div id="grafico-orcamento" class="flex flex-col gap-2">
+                                <div class="h-2 w-full overflow-hidden rounded-full bg-[#137a5b5a]">
+                                    <div class="h-full w-[47%] rounded-full bg-[#137c5c]"></div>
+                                </div>
+                            </div>
+                            <div id="valor-despesa-orcamento" class="text-[13px] text-[#63708A] py-3">R$ 286,90 de R$
+                                600,00
+                                usados</>
+                            </div>
+                            <div id="">
+
+                            </div>
+                        </div>
+                        <div id="feedback-limite"
+                            class="bg-[#137a5b5a] w-full border border-[#E4E9F2] rounded-2xl p-6">
+                            <h3 class="text-[#137c5c]">Pronto para salvar</h3>
+                            <div class="text-[#63708A]">A categoria esta dentro do limite mensal</div>
+                        </div>
+                    </div>
         </main>
     </div>
 
