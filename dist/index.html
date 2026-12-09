@@ -66,7 +66,7 @@
                 </div>
             </button>
         </div>
-<!-- Area de interação -->
+        <!-- Area de interação -->
         <main class="flex-1 min-w-0 p-6">
             <h2 id="titulo-pagina"
                 class="text-xl lg:text-3xl font-bold text-[#14213D] dark:text-white text-wrap pl-4 pb-1">Registrar
@@ -76,28 +76,38 @@
                 class="text-xs lg:text-sm font-light text-[#63708A] dark:text-[#8b9ec3] text-wrap pl-4 pb-5">Preencha
                 os
                 dados e salve para atualizar seu controle</h4>
-<!-- Card registrar despesa -->
+            <!-- Card registrar despesa -->
             <div id="dados-despesa" class="flex flex-col lg:flex-row gap-5 p-3">
                 <div id="form-despesa"
                     class="bg-white lg:w-[50%] w-full border border-[#E4E9F2] dark:bg-[#242424] dark:border-[#111111] rounded-2xl p-6">
                     <h3 class="pb-5 text-[#14213D] dark:text-white font-semibold text-[18px]">Dados da transação</h3>
 
                     <form id="form" class="grid max-w-xl mx-auto gap-7 p-6 grid-cols-2">
-                        <div class="flex flex-col col-span-2 gap-1">
-                            <label for="valor" class="text-[14px] font-semibold dark:text-white">Valor</label>
-                            <input type="number" id="valor" name="valor" required placeholder="Ex: R$ 89,90"
-                                class=" bg-[#F6F8FC] dark:bg-[#2F2F2F] rounded-xl border border-[#E4E9F2] dark:border-[#111111] dark:text-white px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#1f52bd]">
+                        <div class="col-span-2 flex flex-col gap-1">
+                            <label for="valor" class="text-[14px] font-semibold dark:text-white">
+                                Valor <span class="sr-only">em reais</span>
+                            </label>
+
+                            <div class="relative">
+                                <span aria-hidden="true" class="pointer-events-none absolute inset-y-0 left-4 flex items-center
+                   text-gray-500 dark:text-gray-300">R$</span>
+
+                                <input type="text" id="valor" name="valor" inputmode="decimal"
+                                    pattern="[0-9]+(,[0-9]{1,2})?" placeholder="0,00"
+                                    title="Digite um valor como 89 ou 89,90" required class="w-full rounded-xl border border-[#E4E9F2] bg-[#F6F8FC]
+                   py-3 pl-12 pr-4 focus:outline-none focus:ring-2
+                   focus:ring-[#1f52bd] dark:border-[#111111]
+                   dark:bg-[#2F2F2F] dark:text-white">
+                            </div>
                         </div>
                         <div class="flex flex-col col-span-2 gap-1">
-                            <label for="descricao"
-                                class="text-[14px] font-semibold dark:text-white">Descrição</label>
+                            <label for="descricao" class="text-[14px] font-semibold dark:text-white">Descrição</label>
                             <input type="text" id="descricao" name="descricao" required
                                 placeholder="Ex: Compra de remédio"
                                 class=" bg-[#F6F8FC] dark:bg-[#2F2F2F] rounded-xl border border-[#E4E9F2] dark:border-[#111111] dark:text-white px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#1f52bd]">
                         </div>
                         <div class="flex flex-col lg:col-span-1 col-span-2 gap-1">
-                            <label for="categoria"
-                                class="text-[13px] font-semibold dark:text-white">Categoria</label>
+                            <label for="categoria" class="text-[13px] font-semibold dark:text-white">Categoria</label>
 
                             <div class="relative">
                                 <select name="categoria" id="categoria" required class="w-full appearance-none cursor-pointer rounded-xl border border-[#E4E9F2] bg-[#F6F8FC] px-6 py-3 pr-12
@@ -109,6 +119,7 @@
                                     <option value="transporte">Transporte</option>
                                     <option value="moradia">Moradia</option>
                                     <option value="lazer">Lazer</option>
+                                    <option value="saude">Saúde</option>
                                     <option value="outras">Outras</option>
                                 </select>
 
@@ -166,7 +177,7 @@
 
                     </form>
                 </div>
-<!-- Card orçamento -->
+                <!-- Card orçamento -->
                 <div class="flex flex-col gap-5 w-full lg:w-[50%]">
                     <div id="previsao-orcamento"
                         class="bg-white  w-full border border-[#E4E9F2] dark:bg-[#242424] dark:border-[#111111] rounded-2xl p-6">
@@ -188,7 +199,7 @@
                     <div id="feedback-limite"
                         class="bg-[#18af825a] dark:bg-[#137a5bb3] w-full border border-[#E4E9F2] dark:border-[#111111] rounded-2xl p-6">
                         <h3 class="text-[#0b503c] dark:text-[#6EE7B7]">Pronto para salvar</h3>
-                        <div class="text-[#63708A] dark:text-white">A categoria esta dentro do limite mensal</div>
+                        <div class="text-[#63708A] dark:text-white">A categoria está dentro do limite mensal</div>
                     </div>
                 </div>
         </main>
